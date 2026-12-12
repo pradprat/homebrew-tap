@@ -1,6 +1,6 @@
 cask "work-timer" do
   version "0.1.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "cde0d9e83ac579a90e8f50c9b46fecbaf96b7d8b4fbe5163b2a2c24aefb12f41"
 
   url "https://github.com/pradprat/work-timer/releases/download/v#{version}/WorkTimer-#{version}.zip"
   name "Work Timer"
