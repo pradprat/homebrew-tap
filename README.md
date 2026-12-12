@@ -3,12 +3,11 @@
 Homebrew casks for apps by [@pradprat](https://github.com/pradprat).
 
 ```sh
-brew trust --cask pradprat/tap/work-timer
 brew install pradprat/tap/work-timer
 ```
 
-Homebrew 7 and later refuse casks from third-party taps until you trust them,
-which is what the first line does.
+Naming the cask in full adds this tap and marks the cask as trusted, so no
+separate `brew tap` or `brew trust` step is needed.
 
 | Cask | App |
 |---|---|
